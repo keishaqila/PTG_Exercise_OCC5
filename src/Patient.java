@@ -24,10 +24,10 @@ public class Patient extends Person {
             Doctor doctor = dept.findAvailableDoctor(this);
 
             if (doctor == null) {
-                System.out.println("❌ No available doctor for this date.");
+                System.out.println("No available doctor for this date.");
                 System.out.println("Please choose another date.");
             } else {
-                System.out.println("\n✅ Doctor available!");
+                System.out.println("\nDoctor available!");
                 System.out.println(doctor.getDetails());
                 System.out.println("Appointment Date: " + date);
 
